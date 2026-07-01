@@ -1,0 +1,36 @@
+# ====================================================================
+# .gitignore global para repositorio de Tareas de Programación (PROG)
+# ====================================================================
+
+# --- Carpetas autogeneradas de compilación y distribución ---
+**/build/
+**/dist/
+
+# --- Configuraciones privadas locales del usuario (NetBeans) ---
+**/nbproject/private/
+
+# --- Archivos binarios y compilados de Java ---
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+
+# --- Bases de datos en disco locales y rastros de persistencia ---
+# Evita subir archivos pesados o de estado de bases de datos locales (como H2)
+**/*.db
+**/*.trace.db
+
+# --- SDKs y librerías embebidas pesadas ---
+# El SDK de JavaFX de la Tarea 9 y librerías no deben colapsar el historial de Git
+**/lib/javafx-sdk-*/
+
+# --- Archivos temporales, de caché y logs de IDEs ---
+**/.nb-gradle/
+**/*.log
+**/*.crash
+**/nbproject/project.xcworkspace
+
+# --- Archivos ocultos e internos del Sistema Operativo ---
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini

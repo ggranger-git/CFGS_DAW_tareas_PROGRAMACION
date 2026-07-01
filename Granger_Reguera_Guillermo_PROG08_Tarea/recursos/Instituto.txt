@@ -1,0 +1,22 @@
+
+*****************************************************************************
+LISTADO DE PROFESORES
+*****************************************************************************
+NOMBRE DEL PROFESOR: Juan Martinez
+ESPECIALIDAD: Matemáticas
+FECHA DE INSCRIPCION: 2015-07-15
+DEPARTAMENTO: Ciencias
+MODULOS: [Álgebra, Geometría, Trigonometría, Cálculo.]
+*****************************************************************************
+NOMBRE DEL PROFESOR: Laura Sánchez
+ESPECIALIDAD: Filosofía
+FECHA DE INSCRIPCION: 2019-09-30
+DEPARTAMENTO: Humanidades
+MODULOS: [Ética, Metafísica, Historia de la filosofía, Pensamiento crítico.]
+*****************************************************************************
+NOMBRE DEL PROFESOR: Pedro Gómez
+ESPECIALIDAD: Informática
+FECHA DE INSCRIPCION: 2025-04-12
+DEPARTAMENTO: Tecnología
+MODULOS: [Programación, Redes, Seguridad informática, Sistemas operativos.]
+*****************************************************************************
